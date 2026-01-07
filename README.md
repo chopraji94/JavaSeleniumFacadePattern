@@ -1,5 +1,3 @@
-Markdown
-
 # Java Selenium Facade Design Pattern
 
 This repository demonstrates the implementation of the **Facade Design Pattern** in a Selenium Automation Framework. The primary goal of this pattern is to provide a **simplified interface** to the complex set of Selenium WebDriver actions, hiding the intricacies of waits, exception handling, and JavaScript interactions.
